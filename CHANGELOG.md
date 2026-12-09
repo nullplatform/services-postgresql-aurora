@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.1](https://github.com/nullplatform/services-postgresql-aurora/compare/v0.5.0...v0.5.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency opentofu/opentofu to v1.13.11 ([#49](https://github.com/nullplatform/services-postgresql-aurora/issues/49)) ([93b1978](https://github.com/nullplatform/services-postgresql-aurora/commit/93b1978208df80771a5060b52259a5e1167b15e9))
+
 ## [0.5.0](https://github.com/nullplatform/services-postgresql-aurora/compare/v0.4.5...v0.5.0) (2026-11-23)
 
 
