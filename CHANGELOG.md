@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.3](https://github.com/nullplatform/services-postgresql-aurora/compare/v0.5.2...v0.5.3) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** bump nullplatform/scopes/worker-bridge from 2.0.9 to 2.0.10 ([#53](https://github.com/nullplatform/services-postgresql-aurora/issues/53)) ([e5be79d](https://github.com/nullplatform/services-postgresql-aurora/commit/e5be79d6350efd934a393ba167a86dd872e931b7))
+
 ## [0.5.2](https://github.com/nullplatform/services-postgresql-aurora/compare/v0.5.1...v0.5.2) (2026-12-16)
 
 
